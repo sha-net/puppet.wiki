@@ -9,3 +9,5 @@ In this wiki we will install puppet as following:
 We will create a job to run as follow:
 * Download configuration from git configuration (repo) with the requested customer config (branch)
 * Download installation file from git version (repo) with the request version (branch)
+
+![Diagram](https://github.com/sha-net/puppet/blob/master/Puppet.png)
