@@ -1,7 +1,7 @@
 # Setting up Puppet
 
 In this wiki we will install puppet as following:
-* Puppet server (master)
+* Puppet server on ubuntu 16.04 (master)
 * Puppet agent on ubuntu 16.04
 * Puppet agent on windows server
 * Create Github repo (config, install) and branches (customer, version)
