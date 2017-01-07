@@ -14,5 +14,5 @@ _sudo apt-get install puppet-agent_
 
 Thats all, you now have puppet server installed... But, since the installation change the environment, you need to logout and login to the server or the user  
 
-sudo /opt/puppetlabs/bin/puppet resource service puppet ensure=running enable=true  
+_sudo /opt/puppetlabs/bin/puppet resource service puppet ensure=running enable=true_  
 This will verify that the agent start automatic and run every 30 minutes  
