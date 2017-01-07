@@ -4,11 +4,11 @@
 * Install puppet master/server
 
 ### On your puppet master (ubuntu 16.04) run the following:
-cd ~  
-wget https://apt.puppetlabs.com/puppetlabs-release-pc1-xenial.deb  
-sudo dpkg -i puppetlabs-release-pc1-xenial.deb  
-sudo apt-get update  
-sudo apt-get -y install puppetserver  
+_cd ~_  
+_wget https://apt.puppetlabs.com/puppetlabs-release-pc1-xenial.deb_  
+_sudo dpkg -i puppetlabs-release-pc1-xenial.deb_  
+_sudo apt-get update_  
+_sudo apt-get -y install puppetserver_  
 
 Thats all. now you have puppet server installed...
 But, since the installation change the environment, you need to **logout and login to the server or the user**
