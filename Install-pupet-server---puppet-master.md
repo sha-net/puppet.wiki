@@ -10,7 +10,7 @@ sudo dpkg -i puppetlabs-release-pc1-xenial.deb
 sudo apt-get update  
 sudo apt-get -y install puppetserver  
 
-Thats all, you now have puppet server installed...
+Thats all. now you have puppet server installed...
 But, since the installation change the environment, you need to **logout and login to the server or the user**
 
 One last thing, if you would like to install on other OS/version, you will have to use the relevant repo  
