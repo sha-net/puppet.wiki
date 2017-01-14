@@ -11,7 +11,8 @@ _wget https://apt.puppetlabs.com/puppetlabs-release-pc1-xenial.deb_
 _sudo dpkg -i puppetlabs-release-pc1-xenial.deb_  
 _sudo apt-get update_  
 _sudo apt-get install puppet-agent_    
-
+edit the puppet.conf file and add the server under the [master]:
+server = puppet.DOMAIN.COM (DOMAIN.COM is your master DNS)
 Thats all, you now have puppet server installed... But, since the installation change the environment, you need to logout and login to the server or the user  
 
 _sudo /opt/puppetlabs/bin/puppet resource service puppet ensure=running enable=true_  
