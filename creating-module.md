@@ -6,7 +6,7 @@ class fileshare {
  file { '/etc/puppetlabs/puppet/fileserver.conf':  
   ensure  => file,  
   content => template('fileshare/fileshare.conf.erb'),  
-  # Loads /etc/puppetlabs/code/environments/production/modules/fileshare/templates/fileshare.conf.erb  
+  \# Loads /etc/puppetlabs/code/environments/production/modules/fileshare/templates/fileshare.conf.erb  
  }  
 }  
 
