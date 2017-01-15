@@ -19,7 +19,7 @@ class fileshare {
 * mkdir /etc/puppetlabs/code/environments/production/manifests/modules/profile/manifest  
 * mkdir /etc/puppetlabs/code/environments/production/manifests/modules/role/manifest  
 * vi /etc/puppetlabs/code/environments/production/manifests/site.pp  
-node 'puppet.aws-prod.perfectomobile.com' {  
+node 'puppet.aws.com' {  
   include role::puppetmaster  
 }  
 * vi /etc/puppetlabs/code/environments/production/manifests/modules/role/manifest/puppetmaster.pp  
